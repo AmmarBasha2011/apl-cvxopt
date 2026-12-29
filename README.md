@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة cvxopt للغة APL
 
 حلول محدبة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cvxopt`.
